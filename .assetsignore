@@ -1,0 +1,7 @@
+# Files in the published folder that Cloudflare should not serve.
+.git
+.assetsignore
+.nojekyll
+README.md
+wrangler.jsonc
+tools/
